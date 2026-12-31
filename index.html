@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge – Launch Your Career with Your Dream Company</title>
+    <meta name="description" content="Bridge the gap between student skills and industry expectations with company-specific skill mapping, assessments, mock interviews, and personalized learning roadmaps.">
+    <meta property="og:title" content="SkillBridge – Launch Your Career with Your Dream Company">
+    <meta property="og:description" content="Match your technical skills with target companies, take readiness assessments, practice mock interviews, and follow personalized preparation roadmaps.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <a href="#mainRegion" class="skip-link">Skip to main content</a>
+
+    <div class="container">
+        <!-- Site Header -->
+        <header class="site-header">
+            <button type="button" class="logo-container" id="brandHomeBtn" aria-label="SkillBridge home">
+                <div class="logo" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                        <path d="M44.5 17.5c-7.5-.3-14.2 3.1-18.8 8.7l-6.9 1.1c-.9.1-1.5.9-1.4 1.8.1.5.3.9.7 1.2l4.8 3.6 7.2 7.2 3.6 4.8c.5.7 1.5.9 2.2.4.4-.3.7-.7.8-1.2l1.1-6.9c5.6-4.6 9-11.3 8.7-18.8 0-.9-.8-1.7-1.7-1.8-.1 0-.2-.1-.3-.1zm-8.6 10.6a3.5 3.5 0 1 1-4.95-4.95 3.5 3.5 0 0 1 4.95 4.95zM21.5 38.5c-2.6 2.6-4 6.5-4.2 9.4 2.9-.2 6.8-1.6 9.4-4.2 1.2-1.2 1.2-3.2 0-4.4l-.8-.8c-1.2-1.2-3.2-1.2-4.4 0z" fill="#ffffff"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <h1>SkillBridge</h1>
+                    <p>Launch Your Career to Dream Companies</p>
+                </div>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation" hidden>
+                <button type="button" class="nav-link" data-route="/profile">
+                    <i class="fas fa-user"></i> Profile
+                </button>
+                <button type="button" class="nav-link" data-route="/compatibility">
+                    <i class="fas fa-chart-pie"></i> Compatibility
+                </button>
+                <button type="button" class="nav-link" data-route="/companies">
+                    <i class="fas fa-building"></i> Companies
+                </button>
+                <button type="button" class="nav-link" data-route="/roadmap">
+                    <i class="fas fa-road"></i> Roadmap
+                </button>
+            </nav>
+
+            <div class="header-actions" id="headerActions" hidden>
+                <button type="button" class="points-chip" id="headerPointsBtn" aria-label="View points and achievements">
+                    <i class="fas fa-star" aria-hidden="true"></i>
+                    <span id="pointsValue">0</span> Points
+                </button>
+                <div class="user-pill">
+                    <span class="user-avatar" id="userAvatar" aria-hidden="true">S</span>
+                    <span id="usernameDisplay">Student</span>
+                </div>
+                <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Region -->
+        <main id="mainRegion">
+            <!-- Landing & Login View -->
+            <section class="auth-view" id="authView" aria-label="Welcome to SkillBridge">
+                <div class="hero-panel">
+                    <div class="hero-badge">
+                        <i class="fas fa-compass" aria-hidden="true"></i>
+                        Company-Specific Career Preparation
+                    </div>
+                    <h2 class="hero-title">
+                        Bridge Your Skills to <span>Dream Companies</span>
+                    </h2>
+                    <p class="hero-subtitle">
+                        Stop preparing blindly. Map your current technical skills against target company expectations, uncover skill gaps, test your readiness, practice interviews, and follow a structured roadmap.
+                    </p>
+                    <div class="hero-cta-row">
+                        <button type="button" class="btn" id="heroGetStartedBtn">
+                            <i class="fas fa-rocket" aria-hidden="true"></i> Start Your Journey
+                        </button>
+                        <button type="button" class="btn btn-secondary" id="heroPreviewBtn">
+                            <i class="fas fa-layer-group" aria-hidden="true"></i> Explore Modules
+                        </button>
+                    </div>
+
+                    <div class="feature-grid" id="featuresSection">
+                        <article class="feature-card">
+                            <div class="feature-icon" aria-hidden="true"><i class="fas fa-user-check"></i></div>
+                            <h3>Student Skill Profile</h3>
+                            <p>Track your education, career goals, technical skills, and target companies in one workspace.</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-icon" aria-hidden="true"><i class="fas fa-diagram-project"></i></div>
+                            <h3>Company Skill Mapping</h3>
+                            <p>Compare your skills against company expectations and pinpoint exact strengths and gaps.</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-icon" aria-hidden="true"><i class="fas fa-clipboard-check"></i></div>
+                            <h3>Assessments &amp; Interviews</h3>
+                            <p>Evaluate readiness with timed technical quizzes, mock interviews, and answer reviews.</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-icon" aria-hidden="true"><i class="fas fa-road"></i></div>
+                            <h3>Personalized Roadmaps</h3>
+                            <p>Follow step-by-step preparation phases and mark milestones complete as you progress.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="login-box">
+                    <h2>Welcome to SkillBridge</h2>
+                    <p class="login-subtitle">Sign in or create a student profile to begin</p>
+
+                    <div class="form-error" id="loginError" role="alert" aria-live="polite">
+                        <i class="fas fa-circle-exclamation" aria-hidden="true"></i>
+                        <span id="loginErrorText"></span>
+                    </div>
+
+                    <form id="loginForm" novalidate>
+                        <div class="form-group">
+                            <label for="username">Username</label>
+                            <input
+                                type="text"
+                                id="username"
+                                name="username"
+                                class="form-control"
+                                placeholder="Enter your username (min. 2 characters)"
+                                autocomplete="username"
+                                minlength="2"
+                                maxlength="40"
+                                required
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <div class="input-wrapper">
+                                <input
+                                    type="password"
+                                    id="password"
+                                    name="password"
+                                    class="form-control has-toggle"
+                                    placeholder="Enter your password (min. 4 characters)"
+                                    autocomplete="current-password"
+                                    minlength="4"
+                                    required
+                                >
+                                <button
+                                    type="button"
+                                    class="password-toggle"
+                                    id="passwordToggleBtn"
+                                    aria-label="Show password"
+                                    aria-pressed="false"
+                                >
+                                    <i class="fas fa-eye" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-block">
+                            <i class="fas fa-right-to-bracket" aria-hidden="true"></i> Login / Register
+                        </button>
+                    </form>
+
+                    <p class="form-note">New user? Enter a username and password to register locally.</p>
+
+                    <div class="demo-disclaimer">
+                        <i class="fas fa-circle-info" aria-hidden="true"></i>
+                        <span>
+                            <strong>Client-Side Prototype:</strong> Accounts, scores, and roadmaps are saved in your browser's local storage. Passwords are hashed locally for demo separation; do not reuse real passwords.
+                        </span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Authenticated App Workspace -->
+            <div class="app-layout" id="appView" hidden>
+                <!-- Dashboard Sidebar -->
+                <aside class="dashboard" aria-label="Student Dashboard">
+                    <h2 class="dashboard-title">
+                        <i class="fas fa-tachometer-alt" aria-hidden="true"></i> Dashboard
+                    </h2>
+
+                    <div class="stats-mini-grid">
+                        <div class="stat-mini">
+                            <span class="stat-mini-value" id="statSkills">0</span>
+                            <span class="stat-mini-label">Skills</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-mini-value" id="statTargets">0</span>
+                            <span class="stat-mini-label">Targets</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-mini-value" id="statPassed">0</span>
+                            <span class="stat-mini-label">Passed</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-mini-value" id="statMilestones">0</span>
+                            <span class="stat-mini-label">Phases Done</span>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-section">
+                        <h4><span><i class="fas fa-road" aria-hidden="true"></i> Your Roadmaps</span></h4>
+                        <ul class="roadmap-list" id="roadmapList"></ul>
+                    </div>
+
+                    <div class="dashboard-section">
+                        <h4><span><i class="fas fa-chart-line" aria-hidden="true"></i> Test Scores</span></h4>
+                        <div id="testScores"></div>
+                    </div>
+
+                    <div class="dashboard-section">
+                        <h4>
+                            <span><i class="fas fa-trophy" aria-hidden="true"></i> Leaderboard</span>
+                            <span style="font-size: 10px; color: var(--text-muted); font-weight: 500;">Local</span>
+                        </h4>
+                        <ul class="leaderboard" id="leaderboard"></ul>
+                    </div>
+
+                    <div class="dashboard-section">
+                        <h4><span><i class="fas fa-award" aria-hidden="true"></i> Certificates</span></h4>
+                        <div id="certificates"></div>
+                    </div>
+
+                    <div class="sidebar-actions">
+                        <button type="button" class="btn btn-secondary btn-sm btn-block" id="openAchievementsBtn">
+                            <i class="fas fa-medal" aria-hidden="true"></i> View Achievements
+                        </button>
+                        <button type="button" class="btn btn-danger-outline btn-sm btn-block" id="logoutBtn">
+                            <i class="fas fa-sign-out-alt" aria-hidden="true"></i> Log Out
+                        </button>
+                        <button type="button" class="btn btn-accent-outline btn-sm btn-block" id="clearDataBtn">
+                            <i class="fas fa-trash" aria-hidden="true"></i> Clear All Data
+                        </button>
+                    </div>
+                </aside>
+
+                <!-- Dynamic Content Pages -->
+                <div class="main-content">
+                    <!-- 1. Student Profile Page -->
+                    <section class="page active" id="profilePage" aria-labelledby="profileHeading">
+                        <div class="page-header">
+                            <div>
+                                <h2 id="profileHeading">Your Skills &amp; Target Companies</h2>
+                                <p>Add your student details, technical skills, and dream companies to map your readiness.</p>
+                            </div>
+                        </div>
+
+                        <div class="profile-container">
+                            <div class="form-error" id="profileError" role="alert" aria-live="polite">
+                                <i class="fas fa-circle-exclamation" aria-hidden="true"></i>
+                                <span id="profileErrorText"></span>
+                            </div>
+
+                            <!-- Student Details -->
+                            <div class="panel-card">
+                                <h3><i class="fas fa-id-card" aria-hidden="true"></i> Student Profile</h3>
+                                <p>Optional details used on your dashboard and downloadable assessment certificates.</p>
+                                <div class="profile-grid">
+                                    <div class="form-group">
+                                        <label for="fullNameInput">Full Name</label>
+                                        <input type="text" id="fullNameInput" class="form-control" placeholder="e.g., Priya Sharma" maxlength="60">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="educationInput">Education / Degree</label>
+                                        <input type="text" id="educationInput" class="form-control" placeholder="e.g., B.Tech Computer Science" maxlength="80">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="gradYearInput">Graduation Year</label>
+                                        <input type="text" id="gradYearInput" class="form-control" placeholder="e.g., 2027" maxlength="10" inputmode="numeric">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="careerGoalInput">Career Interest / Role</label>
+                                        <input type="text" id="careerGoalInput" class="form-control" placeholder="e.g., Full-Stack Engineer" maxlength="80">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Technical Skills -->
+                            <div class="panel-card">
+                                <h3><i class="fas fa-code" aria-hidden="true"></i> Your Technical Skills</h3>
+                                <p>Type a skill and press Enter (or click Add), or pick from the suggested skills below.</p>
+
+                                <div class="skill-input-row">
+                                    <label for="addSkillInput" class="sr-only">Add a technical skill</label>
+                                    <input type="text" id="addSkillInput" class="form-control" placeholder="Type a skill (e.g., Python, React, SQL) and press Enter" maxlength="40">
+                                    <button type="button" class="btn btn-sm" id="addSkillBtn">
+                                        <i class="fas fa-plus" aria-hidden="true"></i> Add Skill
+                                    </button>
+                                </div>
+
+                                <div class="skills-list" id="skillsList" aria-live="polite"></div>
+
+                                <div class="suggested-skills">
+                                    <h4>Popular Skills (click to toggle):</h4>
+                                    <div class="suggested-skills-list" id="suggestedSkills"></div>
+                                </div>
+                            </div>
+
+                            <!-- Target Companies -->
+                            <div class="panel-card accent">
+                                <h3><i class="fas fa-building" aria-hidden="true"></i> Target Companies</h3>
+                                <p>Select one or more sample company profiles to compare against your current skill set.</p>
+
+                                <div class="company-interests" id="companyInterests"></div>
+                            </div>
+
+                            <button type="button" class="btn btn-accent btn-block" id="matchCompaniesBtn">
+                                <i class="fas fa-magnifying-glass-chart" aria-hidden="true"></i> Check My Compatibility
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- 2. Company Compatibility Results Page -->
+                    <section class="page" id="matchingResultsPage" aria-labelledby="compatibilityHeading">
+                        <div class="page-header">
+                            <div>
+                                <h2 id="compatibilityHeading">Company Compatibility Results</h2>
+                                <p>See how your current skills match each target company and identify your skill gaps.</p>
+                            </div>
+                        </div>
+
+                        <div class="profile-container">
+                            <div id="matchingResultsContent"></div>
+
+                            <div class="test-actions">
+                                <button type="button" class="btn btn-secondary" id="backToProfileBtn">
+                                    <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Profile
+                                </button>
+                                <button type="button" class="btn btn-accent" id="proceedToAssessmentBtn">
+                                    Proceed to Company Selection <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 3. Company Selection Page -->
+                    <section class="page" id="companySelectionPage" aria-labelledby="selectCompanyHeading">
+                        <div class="page-header">
+                            <div>
+                                <h2 id="selectCompanyHeading">Select Your Target Company</h2>
+                                <p>Choose a company profile to start its readiness assessment or view its learning roadmap.</p>
+                            </div>
+                        </div>
+
+                        <div class="company-options" id="eligibleCompaniesList"></div>
+
+                        <div class="form-error" id="selectionError" role="alert" aria-live="polite">
+                            <i class="fas fa-circle-exclamation" aria-hidden="true"></i>
+                            <span id="selectionErrorText"></span>
+                        </div>
+
+                        <div class="test-actions">
+                            <button type="button" class="btn btn-secondary" id="backToMatchingBtn">
+                                <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Results
+                            </button>
+                            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                                <button type="button" class="btn btn-secondary" id="openSelectedRoadmapBtn">
+                                    <i class="fas fa-road" aria-hidden="true"></i> View Roadmap
+                                </button>
+                                <button type="button" class="btn btn-accent" id="startAssessmentBtn">
+                                    Start Assessment <i class="fas fa-play" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 4. Skill Assessment Test Page -->
+                    <section class="page" id="testPage" aria-labelledby="testHeading">
+                        <div class="page-header">
+                            <div>
+                                <h2 id="testHeading">Skill Assessment Test</h2>
+                                <p>Answer all 3 questions to evaluate your readiness for <strong id="testCompanyName"></strong>.</p>
+                            </div>
+                        </div>
+
+                        <div class="test-container">
+                            <div class="test-status-bar">
+                                <span class="status-pill">
+                                    <i class="fas fa-list-check" aria-hidden="true"></i>
+                                    <span id="testProgressText">0 of 3 answered</span>
+                                </span>
+                                <span class="status-pill">
+                                    <i class="fas fa-clock" aria-hidden="true"></i>
+                                    Elapsed: <span id="testTimerText">00:00</span>
+                                </span>
+                            </div>
+
+                            <div class="form-error" id="testError" role="alert" aria-live="polite">
+                                <i class="fas fa-circle-exclamation" aria-hidden="true"></i>
+                                <span id="testErrorText"></span>
+                            </div>
+
+                            <div id="testQuestions"></div>
+
+                            <div class="test-actions">
+                                <button type="button" class="btn btn-secondary" id="cancelTestBtn">
+                                    <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Companies
+                                </button>
+                                <button type="button" class="btn btn-accent" id="submitTestBtn">
+                                    <i class="fas fa-paper-plane" aria-hidden="true"></i> Submit Assessment
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 5. Assessment Results Page -->
+                    <section class="page" id="resultsPage" aria-labelledby="resultsHeading">
+                        <div class="page-header">
+                            <div>
+                                <h2 id="resultsHeading">Assessment Results</h2>
+                                <p>Performance breakdown for <strong id="resultsCompanyName"></strong>.</p>
+                            </div>
+                        </div>
+
+                        <div class="result-container">
+                            <div id="resultContent"></div>
+                        </div>
+                    </section>
+
+                    <!-- 6. Mock Interview Page -->
+                    <section class="page" id="interviewPage" aria-labelledby="interviewHeading">
+                        <div class="page-header">
+                            <div>
+                                <h2 id="interviewHeading">Mock Interview Practice</h2>
+                                <p>Respond to company-oriented interview scenarios for <strong id="interviewCompanyName"></strong>.</p>
+                            </div>
+                        </div>
+
+                        <div class="interview-container">
+                            <div class="inline-banner">
+                                <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                                <span>Choose the strongest engineering approach for each scenario. Passing requires at least 2 out of 3 strong responses.</span>
+                            </div>
+
+                            <div class="form-error" id="interviewError" role="alert" aria-live="polite">
+                                <i class="fas fa-circle-exclamation" aria-hidden="true"></i>
+                                <span id="interviewErrorText"></span>
+                            </div>
+
+                            <div id="interviewQuestions"></div>
+
+                            <div class="test-actions">
+                                <button type="button" class="btn btn-secondary" id="backToResultsBtn">
+                                    <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Results
+                                </button>
+                                <button type="button" class="btn btn-accent" id="submitInterviewBtn">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i> Submit Interview
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 7. Interview Outcome / Job Selection Page -->
+                    <section class="page" id="jobSelectionPage" aria-labelledby="jobSelectionHeading">
+                        <div class="page-header">
+                            <div>
+                                <h2 id="jobSelectionHeading">Interview Outcome</h2>
+                                <p>Summary for <strong id="jobCompanyName"></strong>.</p>
+                            </div>
+                        </div>
+
+                        <div class="result-container">
+                            <div id="jobSelectionContent"></div>
+                        </div>
+                    </section>
+
+                    <!-- 8. Personalized Roadmap Page -->
+                    <section class="page" id="roadmapPage" aria-labelledby="roadmapHeading">
+                        <div class="page-header">
+                            <div>
+                                <h2 id="roadmapHeading">Personalized Learning Roadmap</h2>
+                                <p>Step-by-step preparation guide for <strong id="roadmapCompanyName"></strong>.</p>
+                            </div>
+                        </div>
+
+                        <div class="roadmap-container">
+                            <div class="company-tabs" id="roadmapCompanyTabs" role="tablist" aria-label="Select company roadmap"></div>
+                            <div id="roadmapContent"></div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <span>&copy; 2026 SkillBridge – Launch Your Career with Your Dream Company</span>
+            <span>Sample company data &amp; browser localStorage demo. Real backend auth &amp; AI features are planned future enhancements.</span>
+        </footer>
+    </div>
+
+    <!-- Top-Right Toast Stack -->
+    <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Achievements Modal -->
+    <div class="modal-backdrop" id="achievementsModal" role="dialog" aria-modal="true" aria-labelledby="achievementsModalTitle" hidden>
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h3 id="achievementsModalTitle"><i class="fas fa-trophy" style="color: var(--warning);" aria-hidden="true"></i> Achievements &amp; Points</h3>
+                <button type="button" class="modal-close" data-close-modal="achievementsModal" aria-label="Close achievements modal">
+                    <i class="fas fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div style="margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: var(--surface-elevated); border-radius: var(--radius-md); border: 1px solid var(--border);">
+                <span style="color: var(--text-secondary); font-size: 14px;">Total Points Earned</span>
+                <strong id="modalPointsValue" style="font-size: 20px; color: #fbbf24;">0</strong>
+            </div>
+            <div id="achievementsList"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-secondary btn-sm" data-close-modal="achievementsModal">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle" hidden>
+        <div class="modal-dialog" style="max-width: 440px;">
+            <div class="modal-header">
+                <h3 id="confirmModalTitle">Confirm Action</h3>
+                <button type="button" class="modal-close" data-close-modal="confirmModal" aria-label="Close confirmation modal">
+                    <i class="fas fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+            <p id="confirmModalMessage" style="color: var(--text-secondary); font-size: 15px;"></p>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-secondary btn-sm" data-close-modal="confirmModal">Cancel</button>
+                <button type="button" class="btn btn-danger-outline btn-sm" id="confirmModalProceedBtn">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/data.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>

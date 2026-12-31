@@ -1,0 +1,25 @@
+{
+  "name": "skillbridge-career",
+  "version": "1.0.0",
+  "description": "SkillBridge – Launch Your Career with Your Dream Company. A static career preparation platform with skill mapping, assessments, mock interviews, and personalized learning roadmaps.",
+  "private": true,
+  "scripts": {
+    "build": "node --check js/data.js && node --check js/app.js",
+    "test": "node --check js/data.js && node --check js/app.js",
+    "dev": "npx --yes serve -s . -l 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/minhajparveen-2008/SkillBridge---Launch-Your-Career-with-Your-Dream-Company-.git"
+  },
+  "keywords": [
+    "skillbridge",
+    "career-preparation",
+    "skill-mapping",
+    "learning-roadmap",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "license": "MIT"
+}
